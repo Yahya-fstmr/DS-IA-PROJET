@@ -1,0 +1,7 @@
+# Environnement virtuel : ne jamais le pousser sur GitHub
+.venv/
+
+# Fichiers temporaires Python et Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
